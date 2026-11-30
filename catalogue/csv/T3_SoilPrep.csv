@@ -1,0 +1,7 @@
+moisture_regime,substrate,methods,output_status,site_types_by_default,also_reached,source
+dry,mineral,M1; M2,equivalent options,"Sl, Mr, Ln, Dm, Vr, Gr, Av, Am, As",any site type with this moisture regime when the owner's answer sets the substrate to mineral (L3-02),Dumins & Lazdina 2018; Ring & Sikström 2024; Lazdiņa 2024
+dry,organic,M1,determined,none by default,any site type with this moisture regime when the owner's answer sets the substrate to organic (L3-02),Dumins & Lazdina 2018; Ring & Sikström 2024; Lazdiņa 2024
+periodically waterlogged,mineral,M1; M2; M3,equivalent options,"Dms, Vrs, Grs, Ap",any site type with this moisture regime when the owner's answer sets the substrate to mineral (L3-02),Dumins & Lazdina 2018; Ring & Sikström 2024; Lazdiņa 2024
+periodically waterlogged,organic,M1; M3,equivalent options,"Kv, Km, Ks, Kp",any site type with this moisture regime when the owner's answer sets the substrate to organic (L3-02),Dumins & Lazdina 2018; Ring & Sikström 2024; Lazdiņa 2024
+waterlogged,mineral,M2; M3,equivalent options,"Gs, Mrs",any site type with this moisture regime when the owner's answer sets the substrate to mineral (L3-02),Dumins & Lazdina 2018; Ring & Sikström 2024; Lazdiņa 2024
+waterlogged,organic,M3,determined,"Pv, Nd, Db, Lk",any site type with this moisture regime when the owner's answer sets the substrate to organic (L3-02),Dumins & Lazdina 2018; Ring & Sikström 2024; Lazdiņa 2024

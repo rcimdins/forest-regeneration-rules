@@ -1,0 +1,9 @@
+step,module,input,rules,tables,output,output_status
+1,Select the area,"MVR compartment selected on the map, or a polygon drawn by the user","IN-01, AR-01, DQ-01, DQ-02, DQ-03","T1, T7","forest site type, area (ha), location; previous-stand species for information only",-
+2,Screen land use,LAD field blocks; MVR land category,SC-01,-,agricultural land → no recommendation,professional assessment required
+3,Scope,-,RM-01,-,artificial regeneration by planting; regeneration starts from scratch,-
+4,Soil preparation (interface step 1),moisture regime and default substrate of the site type; owner's answer on the peat layer,"L3-01, L3-02, DQ-05, L3-03, L3-04","T1, T3, T3b",soil-preparation methods M1–M3; warning if the answer does not match the site type,determined / equivalent options; warning
+5,Species (interface step 2),forest site type,"L1-01, L1-02, L2-01, L2-02, L2-03, L2-04","T1, T2","Scots pine (legal), or the primary species and, where applicable, the secondary species",determined / primary + secondary
+6,Planting material,species and location,"PR-01, PR-02, PM-01",T5,admissible provenance regions and material categories,determined
+7,Number of seedlings,"species, site type and area","DN-01, DN-02, DN-03","T1, T4, T5",seedlings to plant + reserve = total; legal criteria for the regeneration assessment,determined
+8,Output,finished recommendation,"OR-01, CO-01",-,recommendation shown without an order; ordering and indicative costs follow separately and do not change it,-

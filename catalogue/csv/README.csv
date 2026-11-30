@@ -1,0 +1,28 @@
+Supplementary Table S1. Rule catalogue of the forest regeneration decision-support framework,
+"Catalogue version 3.1 (2026-11-30). Accompanies manuscript forests-4695270 (Cimdins & Lazdina), revised version. DOI: [to fill]. Licence: CC BY 4.0.",
+,
+"The catalogue lists every rule of the framework with its condition, output, rule type (legal constraint, silvicultural recommendation, expert assumption or system rule), source and the tables it uses. Reference tables hold the values used by the rules. Version 3.1 follows the revised manuscript (Table 2, Figures 2 and 4) and adds the engine improvements of version 3.0 (owner's peat answer, land-use screening, planting-material categories, engine locations).",
+,
+Output status,
+"determined – one admissible result (legal species, single candidate species, single method)",
+"primary + secondary – the primary species is recommended; the secondary species is an acceptable alternative, not an equivalent option",
+equivalent options – two or three soil-preparation methods; the owner chooses,
+warning / professional assessment required – the input data must be checked or the case is outside the scope,
+,
+"Species codes: P Scots pine, E Norway spruce, B birch, Ma black alder. Methods: M1 disc trenching or ploughing, M2 rotary mounding, M3 excavator-bucket mounding.",
+,
+Sheets,
+Workflow,"How a recommendation is produced, step by step (order of the interface in Figure 4)"
+Fig2_DecisionTree,Figure 2 of the manuscript: decision tree (Levels 1–3)
+Rules,"All rules: condition, output, rule type, source, tables, output status, engine location"
+T1_SiteTypes,"23 forest site types: moisture regime, default substrate, legal pine requirement, species, reserve (Table 2)"
+T2_Candidates,Primary and secondary species for the 14 site types without a legally prescribed species
+T3_SoilPrep,"Soil-preparation methods by moisture regime and substrate (Figure 2, Level 3)"
+T3b_Methods,Definitions of methods M1–M3
+T4_Density,Planting density by site type = legal minimum + reserve (formulas)
+T5_Species,"Species: legal minimum, provenance regions, movement rule, planting-material categories"
+T7_DataSources,Input datasets and versions
+,
+Legend,
+[to fill] / [to confirm],Yellow cells must be filled or confirmed by the authors before publication.
+Blue numbers,"Inputs (legal minimum, reserve, planted threshold). Black numbers are formulas."

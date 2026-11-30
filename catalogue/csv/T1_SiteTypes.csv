@@ -1,0 +1,24 @@
+site_type,name_lv,latin_name,soil_group,soil_group_lv,moisture_regime,default_substrate,pine_required_by_law,decision_branch,primary_species,secondary_species,fertility_class,reserve_per_ha,source
+Sl,Sils,Cladinoso-callunosa,dry mineral soils,sausieņi,dry,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Mr,Mētrājs,Vacciniosa,dry mineral soils,sausieņi,dry,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Ln,Lāns,Myrtillosa,dry mineral soils,sausieņi,dry,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Dm,Damaksnis,Hylocomiosa,dry mineral soils,sausieņi,dry,mineral,no,Level 2 (recommendation),P,E,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Vr,Vēris,Oxalidosa,dry mineral soils,sausieņi,dry,mineral,no,Level 2 (recommendation),E,-,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Gr,Gārša,Aegopodiosa,dry mineral soils,sausieņi,dry,mineral,no,Level 2 (recommendation),E,-,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Gs,Grīnis,Cladinoso-sphagnosa,wet mineral soils,slapjaiņi,waterlogged,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Mrs,Slapjais mētrājs,Vaccinioso-sphagnosa,wet mineral soils,slapjaiņi,waterlogged,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Dms,Slapjais damaksnis,Myrtilloso-sphagnosa,wet mineral soils,slapjaiņi,periodically waterlogged,mineral,no,Level 2 (recommendation),P,B,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Vrs,Slapjais vēris,Myrtilloso-polytrichosa,wet mineral soils,slapjaiņi,periodically waterlogged,mineral,no,Level 2 (recommendation),E,B,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Grs,Slapjā gārša,Dryopterioso-caricosa,wet mineral soils,slapjaiņi,periodically waterlogged,mineral,no,Level 2 (recommendation),B,-,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Pv,Purvājs,Sphagnosa,wet organic soils,purvaiņi,waterlogged,organic,no,Level 2 (recommendation),P,-,less fertile,200,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Nd,Niedrājs,Caricoso-phragmitosa,wet organic soils,purvaiņi,waterlogged,organic,no,Level 2 (recommendation),P,B,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Db,Dumbrājs,Dryopteriosa,wet organic soils,purvaiņi,waterlogged,organic,no,Level 2 (recommendation),Ma,B,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Lk,Liekņa,Filipendulosa,wet organic soils,purvaiņi,waterlogged,organic,no,Level 2 (recommendation),Ma,-,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Av,Viršu ārenis,Callunosa mel.,drained mineral soils,āreņi,dry,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Am,Mētru ārenis,Vacciniosa mel.,drained mineral soils,āreņi,dry,mineral,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+As,Šaurlapju ārenis,Myrtillosa mel.,drained mineral soils,āreņi,dry,mineral,no,Level 2 (recommendation),P,E,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Ap,Platlapju ārenis,Mercurialiosa mel.,drained mineral soils,āreņi,periodically waterlogged,mineral,no,Level 2 (recommendation),E,Ma,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Kv,Viršu kūdrenis,Callunosa turf. mel.,drained organic soils,kūdreņi,periodically waterlogged,organic,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Km,Mētru kūdrenis,Vacciniosa turf. mel.,drained organic soils,kūdreņi,periodically waterlogged,organic,yes,Level 1 (legal),P,-,less fertile,200,Reg. 308 p. 5.1; Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Ks,Šaurlapju kūdrenis,Myrtillosa turf. mel.,drained organic soils,kūdreņi,periodically waterlogged,organic,no,Level 2 (recommendation),P,E,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
+Kp,Platlapju kūdrenis,Oxalidosa turf. mel.,drained organic soils,kūdreņi,periodically waterlogged,organic,no,Level 2 (recommendation),E,Ma,fertile,400,Liepa et al. 2014; Jansons et al. 2019; Figure 2
