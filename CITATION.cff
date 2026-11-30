@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the rule catalogue, the test cases or the reference implementation, please cite them."
+title: "Rule catalogue and test cases of a rule-based forest regeneration decision-support framework (Latvia)"
+version: "3.1"
+date-released: "2026-11-30"
+authors:
+  - family-names: "Cimdiņš"
+    given-names: "Reinis"
+  - family-names: "Lazdiņa"
+    given-names: "Dagnija"
+license: "CC-BY-4.0"   # catalogue, tables, geodata, test cases; scripts are MIT (see LICENSE) — to be confirmed
+doi: "[to fill — Zenodo]"
+repository-code: "[to fill]"
+references:
+  - type: article
+    title: "Public Geospatial Data for Forest Regeneration Planning in Latvia: Development and Evaluation of a Rule-Based Decision-Support Framework"
+    authors:
+      - family-names: "Cimdins"
+        given-names: "Reinis"
+      - family-names: "Lazdina"
+        given-names: "Dagnija"
+    journal: "Forests"
+    year: 2026
+    notes: "submitted; manuscript forests-4695270"
