@@ -2,7 +2,7 @@
 
     python tools/replay.py --reference                      # self-check of the reference implementation
     python tools/replay.py --api https://<service>          # any service exposing POST /api/recommend (the authors' application)
-    python tools/replay.py --api http://127.0.0.1:8010 --report CONFORMANCE.md
+    python tools/replay.py --api http://127.0.0.1:8010 --report report.md
 
 Exit code 1 if any case differs. The authors' application is compared on the fields it returns: primary and secondary
 species, soil-preparation methods, provenance regions and seedling numbers.
