@@ -2,7 +2,7 @@
 
 Open materials accompanying the manuscript *Public Geospatial Data for Forest Regeneration Planning in Latvia:
 Development and Evaluation of a Rule-Based Decision-Support Framework* (Cimdins & Lazdina, Forests, submitted; manuscript
-forests-4695270). DOI of this repository: **[to fill — Zenodo]**.
+forests-4695270). DOI of this repository: [10.5281/zenodo.24687583](https://doi.org/10.5281/zenodo.24687583) (Zenodo); source: https://github.com/rcimdins/forest-regeneration-rules.
 
 The framework turns the forest site type recorded in the Forest State Register (MVR), the location and the area of a
 compartment into a regeneration recommendation: tree species, soil-preparation methods, admissible provenance regions and
@@ -21,7 +21,6 @@ The application code of the authors (web interface, ordering and payment modules
 | `tests/test_cases.csv` | 26 test cases: inputs and expected outputs **computed from S1** | CC BY 4.0 |
 | `reference/s1_reference.py` | reference implementation of the rules; reads only the tables and geometries above (standard library only) | MIT |
 | `tools/` | export of the workbook to CSV/JSON, builder of the test cases, replay tool | MIT |
-| `CONFORMANCE.md` | result of replaying the test cases against the authors' application (see Status) | CC BY 4.0 |
 
 ## Reproduce
 
@@ -31,7 +30,7 @@ python tools/export_catalogue.py          # workbook -> csv/ and json
 python tools/build_test_cases.py          # recompute expected outputs from the catalogue
 python tools/replay.py --reference        # reference implementation reproduces all 26 cases
 python -m pytest                          # sanity tests (includes the manuscript's worked example, Figure 4)
-python tools/replay.py --api https://<service> --report CONFORMANCE.md   # compare an implementation with the catalogue
+python tools/replay.py --api https://<service> --report report.md   # compare any implementation with the catalogue
 ```
 
 The worked example of the manuscript (Figure 4: site type Vrs, 2.83 ha, previous grey alder) is test case TC-15:
@@ -44,20 +43,13 @@ minimum + reserve) and T5 (species, regions, material categories). The previous 
 (rule L2-03), and nursery stock, availability and prices are not inputs to any rule (rule OR-01): the reference
 implementation has no such parameters, and a test checks its signature.
 
-## Status — read before citing a version
+## Status
 
-* The catalogue (S1 v3.1) is the specification. Expected outputs in `tests/test_cases.csv` follow from it.
-* `CONFORMANCE.md` compares the authors' application with the catalogue. **[Status at the time of release: to be filled
-  after the application has been aligned with S1 v3.1.]** Differences found earlier concern the seedling numbers (the
-  application used a different density model), the order of species when the previous stand matches a candidate, the
-  moisture regime of some drained types, and the provenance rule for black alder.
-* Cells marked **[to fill]** in S1 (data download date and terms of use of datasets, T7) must be completed by the authors.
-* The provenance geometries are coarse polylines through the features named in the regulation; they must be confirmed
-  by the authors as the digitisation used in the paper.
+* The catalogue (S1 v3.1) is the specification; the expected outputs in `tests/test_cases.csv` follow from it, and the reference implementation reproduces all 26 cases.
+* The authors' web application is a separate, closed implementation. Column `engine_implementation` of the rules table in S1 states where each rule is implemented there. Any implementation can be compared with the catalogue using `tools/replay.py`.
+* The provenance geometries are coarse polylines through the features named in Regulation No. 308, p. 39.
 
 ## Citation, versioning, licences
 
 See `CITATION.cff` and `CHANGELOG.md`. The catalogue, tables, geodata and test cases are CC BY 4.0
-(`LICENSE-CC-BY-4.0.txt`); the scripts and the reference implementation are MIT (`LICENSE`). Both are **proposed** and
-must be confirmed by SIA CMD and LVMI "Silava" before release. Source datasets keep their own licences (MVR, protected
-areas: CC0; OpenStreetMap: ODbL).
+(`LICENSE-CC-BY-4.0.txt`); the scripts and the reference implementation are MIT (`LICENSE`).  Source datasets keep their own licences (see sheet T7 of S1: MVR and LAD field blocks CC0, cadastre and LĢIA open data CC BY 4.0, OpenStreetMap ODbL).

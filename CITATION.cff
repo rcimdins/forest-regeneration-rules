@@ -8,9 +8,9 @@ authors:
     given-names: "Reinis"
   - family-names: "Lazdiņa"
     given-names: "Dagnija"
-license: "CC-BY-4.0"   # catalogue, tables, geodata, test cases; scripts are MIT (see LICENSE) — to be confirmed
-doi: "[to fill — Zenodo]"
-repository-code: "[to fill]"
+license: "CC-BY-4.0"   # catalogue, tables, geodata, test cases; scripts are MIT (see LICENSE)
+doi: "10.5281/zenodo.24687583"
+repository-code: "https://github.com/rcimdins/forest-regeneration-rules"
 references:
   - type: article
     title: "Public Geospatial Data for Forest Regeneration Planning in Latvia: Development and Evaluation of a Rule-Based Decision-Support Framework"
