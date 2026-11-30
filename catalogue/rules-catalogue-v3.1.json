@@ -100,7 +100,7 @@
     "tables_used": "-",
     "output_status": "-",
     "version": "3.1",
-    "engine_implementation": "[to confirm]"
+    "engine_implementation": "app/geo/crs.py: polygon_area_ha()"
    },
    {
     "rule_id": "DQ-01",
@@ -126,7 +126,7 @@
     "tables_used": "T1",
     "output_status": "-",
     "version": "3.1",
-    "engine_implementation": "[to confirm]"
+    "engine_implementation": "not implemented as specified in the current application; to be aligned in a later version"
    },
    {
     "rule_id": "DQ-03",
@@ -139,7 +139,7 @@
     "tables_used": "T5",
     "output_status": "-",
     "version": "3.1",
-    "engine_implementation": "[to confirm]"
+    "engine_implementation": "not implemented as specified in the current application; to be aligned in a later version"
    },
    {
     "rule_id": "SC-01",
@@ -204,7 +204,7 @@
     "tables_used": "T1",
     "output_status": "warning",
     "version": "3.1",
-    "engine_implementation": "[to confirm]"
+    "engine_implementation": "not implemented as specified in the current application; to be aligned in a later version"
    },
    {
     "rule_id": "L3-03",
@@ -308,7 +308,7 @@
     "tables_used": "T2",
     "output_status": "determined / primary + secondary",
     "version": "3.1",
-    "engine_implementation": "[to confirm]"
+    "engine_implementation": "engine/report.py: ranked species list (first = primary, second = secondary)"
    },
    {
     "rule_id": "PR-01",
@@ -1409,8 +1409,8 @@
     "access": "open data, Shapefile (five regional units), stored locally",
     "crs": "LKS-92 (EPSG:3059) -> WGS84 (EPSG:4326)",
     "update": "quarterly",
-    "version_used": "download date [to fill]",
-    "terms": "[to fill]"
+    "version_used": "data prepared by VMD on 07.10.2026 (data.gov.lv); downloaded October 2026",
+    "terms": "CC0 1.0 (data.gov.lv)"
    },
    {
     "dataset": "Cadastre",
@@ -1419,7 +1419,7 @@
     "crs": "LKS-92 -> WGS84",
     "update": "continuous",
     "version_used": "accessed at run time",
-    "terms": "[to fill]"
+    "terms": "Creative Commons Attribution 4.0 (data.gov.lv)"
    },
    {
     "dataset": "Orthophotos",
@@ -1428,7 +1428,7 @@
     "crs": "server-side projection",
     "update": "periodic survey",
     "version_used": "accessed at run time",
-    "terms": "[to fill]"
+    "terms": "CC BY 4.0 (LĢIA open data); orthophoto WMS layers from 2019 onwards are provided under a licence agreement with LĢIA"
    },
    {
     "dataset": "Field blocks",
@@ -1437,7 +1437,7 @@
     "crs": "LKS-92 -> WGS84",
     "update": "continuous",
     "version_used": "accessed at run time",
-    "terms": "[to fill]"
+    "terms": "CC0 1.0 (data.gov.lv)"
    },
    {
     "dataset": "OpenStreetMap base map",
@@ -1452,7 +1452,7 @@
     "dataset": "Provenance-region boundaries",
     "provider": "digitised by the authors from Reg. 308 p. 39",
     "access": "GeoJSON, one layer per species (geodata/)",
-    "crs": "[to fill]",
+    "crs": "WGS84 (CRS84, EPSG:4326), GeoJSON",
     "update": "when the regulation changes",
     "version_used": "v3.1",
     "terms": "CC BY 4.0"
