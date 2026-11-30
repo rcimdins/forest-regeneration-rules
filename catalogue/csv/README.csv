@@ -1,5 +1,5 @@
 Supplementary Table S1. Rule catalogue of the forest regeneration decision-support framework,
-"Catalogue version 3.1 (2026-11-30). Accompanies manuscript forests-4695270 (Cimdins & Lazdina), revised version. DOI: [to fill]. Licence: CC BY 4.0.",
+"Catalogue version 3.1 (2026-11-30). Accompanies manuscript forests-4695270 (Cimdins & Lazdina), revised version. DOI: 10.5281/zenodo.24687583. Repository: https://github.com/rcimdins/forest-regeneration-rules. Licence: CC BY 4.0.",
 ,
 "The catalogue lists every rule of the framework with its condition, output, rule type (legal constraint, silvicultural recommendation, expert assumption or system rule), source and the tables it uses. Reference tables hold the values used by the rules. Version 3.1 follows the revised manuscript (Table 2, Figures 2 and 4) and adds the engine improvements of version 3.0 (owner's peat answer, land-use screening, planting-material categories, engine locations).",
 ,
@@ -24,5 +24,5 @@ T5_Species,"Species: legal minimum, provenance regions, movement rule, planting-
 T7_DataSources,Input datasets and versions
 ,
 Legend,
-[to fill] / [to confirm],Yellow cells must be filled or confirmed by the authors before publication.
+Column engine_implementation (Rules) states where a rule is implemented in the authors' application; 'not implemented' marks rules that the application does not yet follow as specified.,Yellow cells must be filled or confirmed by the authors before publication.
 Blue numbers,"Inputs (legal minimum, reserve, planted threshold). Black numbers are formulas."

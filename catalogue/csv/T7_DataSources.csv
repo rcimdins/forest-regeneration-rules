@@ -1,8 +1,8 @@
 dataset,provider,access,crs,update,version_used,terms
-Forest State Register (MVR),State Forest Service (VMD),"open data, Shapefile (five regional units), stored locally",LKS-92 (EPSG:3059) -> WGS84 (EPSG:4326),quarterly,download date [to fill],[to fill]
-Cadastre,State Land Service (VZD),WFS module; in the prototype read from the MVR and a WMS layer,LKS-92 -> WGS84,continuous,accessed at run time,[to fill]
-Orthophotos,Latvian Geospatial Information Agency (LĢIA),WMS at run time (via the LVM GEO service),server-side projection,periodic survey,accessed at run time,[to fill]
-Field blocks,Rural Support Service (LAD),WFS (GML) at run time,LKS-92 -> WGS84,continuous,accessed at run time,[to fill]
+Forest State Register (MVR),State Forest Service (VMD),"open data, Shapefile (five regional units), stored locally",LKS-92 (EPSG:3059) -> WGS84 (EPSG:4326),quarterly,data prepared by VMD on 07.10.2026 (data.gov.lv); downloaded October 2026,CC0 1.0 (data.gov.lv)
+Cadastre,State Land Service (VZD),WFS module; in the prototype read from the MVR and a WMS layer,LKS-92 -> WGS84,continuous,accessed at run time,Creative Commons Attribution 4.0 (data.gov.lv)
+Orthophotos,Latvian Geospatial Information Agency (LĢIA),WMS at run time (via the LVM GEO service),server-side projection,periodic survey,accessed at run time,CC BY 4.0 (LĢIA open data); orthophoto WMS layers from 2019 onwards are provided under a licence agreement with LĢIA
+Field blocks,Rural Support Service (LAD),WFS (GML) at run time,LKS-92 -> WGS84,continuous,accessed at run time,CC0 1.0 (data.gov.lv)
 OpenStreetMap base map,OpenStreetMap contributors,web map tiles,Web Mercator,continuous,accessed at run time,ODbL OpenStreetMap Contributors
-Provenance-region boundaries,digitised by the authors from Reg. 308 p. 39,"GeoJSON, one layer per species (geodata/)",[to fill],when the regulation changes,v3.1,CC BY 4.0
+Provenance-region boundaries,digitised by the authors from Reg. 308 p. 39,"GeoJSON, one layer per species (geodata/)","WGS84 (CRS84, EPSG:4326), GeoJSON",when the regulation changes,v3.1,CC BY 4.0
 Regulation No. 308,Cabinet of Ministers of Latvia,likumi.lv/ta/id/247349,,when amended,consolidated version in force since 17.08.2024 (accessed 20.10.2026),
